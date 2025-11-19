@@ -1,0 +1,62 @@
+body {
+  font-family: "Inter", "Helvetica", Arial;
+  background-color: rgba(73, 70, 71, 0.2);
+}
+
+h1 {
+  font-size: 2, 5rem;
+  color: royalblue;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #4183ac;
+  letter-spacing: 1px;
+}
+
+p {
+  font-size: 1rem;
+  color: rgb(13, 13, 13);
+  line-height: normal;
+}
+
+#s1 {
+  text-align: justify;
+}
+
+#skills {
+  text-decoration: underline;
+}
+
+#contacto {
+  word-spacing: 10px;
+}
+
+#s2 {
+  background-color: lightsteelblue;
+  border-radius: 8px;
+  padding: 5px 5px;
+}
+
+.card {
+  background-color: lightsteelblue;
+  border: 2px solid #4183ac;
+  border-radius: 8px;
+  padding: 15px;
+  width: 300px;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+  margin: 20px 0;
+}
+
+.btn {
+  background-color: royalblue;
+  color: white;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.btn:hover {
+  background-color: royalblue;
+  transform: scale(1.05);
+}
